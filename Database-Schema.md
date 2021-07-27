@@ -3,7 +3,7 @@ Users
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
-| display_name | varchar | not null, unique |
+| username | varchar | not null, unique |
 | profile_url | varchar | nullable |
 | bio | varchar | nullable |
 | email | varchar |not null, unique |
